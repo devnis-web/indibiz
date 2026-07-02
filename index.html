@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============ SEO META ============ -->
+<title>Jasa Pemasangan WiFi Terpercaya & Cepat | Indibiz</title>
+<meta name="description" content="Indibiz melayani jasa pemasangan WiFi rumah, kos, kantor, sekolah, CCTV, dan jaringan LAN. Teknisi berpengalaman, harga transparan, respon cepat kurang dari 5 menit. Pasang sekarang!">
+<meta name="keywords" content="pasang wifi, jasa pemasangan wifi, internet rumah, wifi murah, wifi fiber, pasang cctv, jaringan lan, wifi kos, wifi kantor">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://indibiz.example.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Indibiz — Pasang WiFi Cepat & Terpercaya">
+<meta property="og:description" content="Layanan pemasangan WiFi fiber, CCTV, dan jaringan LAN untuk rumah, kos, kantor, hingga sekolah. Respon cepat, harga transparan, teknisi berpengalaman.">
+<meta property="og:image" content="https://indibiz.example.com/og-image.jpg">
+<meta property="og:locale" content="id_ID">
+
+<!-- Local SEO -->
+<meta name="geo.placename" content="Isi Kota/Kabupaten">
+<meta name="geo.region" content="ID">
+
+<!-- Preconnect & Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: { DEFAULT: '#2563EB', dark: '#1D4ED8', light: '#DBEAFE' },
+          secondary: '#0EA5E9',
+          accent: { DEFAULT: '#10B981', light: '#D1FAE5' },
+          bg: '#F8FAFC',
+          ink: '#111827',
+        },
+        fontFamily: {
+          heading: ['Poppins', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+        boxShadow: {
+          soft: '0 10px 30px -10px rgba(37, 99, 235, 0.15)',
+          card: '0 4px 20px -4px rgba(17, 24, 39, 0.08)',
+        },
+        borderRadius: {
+          xl2: '1.25rem',
+        },
+        keyframes: {
+          pulseDot: {
+            '0%, 100%': { opacity: 0.3, transform: 'scale(1)' },
+            '50%': { opacity: 1, transform: 'scale(1.4)' },
+          },
+          floatSlow: {
+            '0%, 100%': { transform: 'translateY(0px)' },
+            '50%': { transform: 'translateY(-10px)' },
+          },
+          waveMove: {
+            '0%': { strokeDashoffset: 0 },
+            '100%': { strokeDashoffset: -200 },
+          },
+          fadeUp: {
+            '0%': { opacity: 0, transform: 'translateY(24px)' },
+            '100%': { opacity: 1, transform: 'translateY(0)' },
+          },
+        },
+        animation: {
+          pulseDot: 'pulseDot 2s ease-in-out infinite',
+          floatSlow: 'floatSlow 4s ease-in-out infinite',
+          waveMove: 'waveMove 6s linear infinite',
+          fadeUp: 'fadeUp 0.7s ease-out forwards',
+        },
+      },
+    },
+  }
+</script>
+
+<!-- Lucide Icons -->
+<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: #F8FAFC; color: #111827; }
+  h1, h2, h3, h4, .font-heading { font-family: 'Poppins', sans-serif; }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  .reveal { opacity: 1 !important; }
+  .reveal.in-view { animation: fadeUp 0.7s ease-out forwards; }
+
+  ::selection { background: #DBEAFE; color: #1D4ED8; }
+
+  .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; }
+  .accordion-item.open .accordion-content { max-height: 300px; }
+  .accordion-item.open .chevron { transform: rotate(180deg); }
+  .chevron { transition: transform 0.3s ease; }
+
+  .testi-track { transition: transform 0.5s ease; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+
+  .signal-line { stroke-dasharray: 6 10; }
+</style>
+</head>
+
+<body class="bg-bg text-ink font-body antialiased">
+
+<!-- ============ SCHEMA.ORG LOCAL BUSINESS ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Indibiz",
+  "description": "Jasa pemasangan WiFi rumah, kantor, kos-kosan, sekolah, CCTV, jaringan LAN, dan maintenance internet.",
+  "areaServed": "Isi Kota/Kabupaten",
+  "priceRange": "$$",
+  "telephone": "+62-8xx-xxxx-xxxx"
+}
+</script>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-5 md:px-8">
+    <div id="navInner" class="flex items-center justify-between h-16 md:h-20 rounded-b-2xl transition-all duration-300 px-4 md:px-6">
+      <a href="#hero" class="flex items-center gap-2 font-heading font-extrabold text-xl md:text-2xl text-primary">
+        <span class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
+          <i data-lucide="wifi" class="w-5 h-5 text-white"></i>
+        </span>
+        indibiz
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-ink/80">
+        <a href="#layanan" class="hover:text-primary transition-colors">Layanan</a>
+        <a href="#paket" class="hover:text-primary transition-colors">Paket</a>
+        <a href="#area-layanan" class="hover:text-primary transition-colors">Area Layanan</a>
+        <a href="#faq" class="hover:text-primary transition-colors">FAQ</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#cta-besar" class="hidden sm:inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-soft transition-all hover:-translate-y-0.5">
+          Pasang Sekarang
+        </a>
+        <button id="menuBtn" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg" aria-label="Buka menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden glass rounded-2xl mt-2 mb-3 p-4 shadow-card">
+      <a href="#layanan" class="block py-2.5 px-3 rounded-lg hover:bg-primary-light font-medium">Layanan</a>
+      <a href="#paket" class="block py-2.5 px-3 rounded-lg hover:bg-primary-light font-medium">Paket</a>
+      <a href="#area-layanan" class="block py-2.5 px-3 rounded-lg hover:bg-primary-light font-medium">Area Layanan</a>
+      <a href="#faq" class="block py-2.5 px-3 rounded-lg hover:bg-primary-light font-medium">FAQ</a>
+      <a href="#cta-besar" class="block mt-2 text-center bg-primary text-white py-2.5 rounded-lg font-semibold">Pasang Sekarang</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative pt-32 pb-20 md:pt-44 md:pb-28 overflow-hidden">
+  <!-- Signature background: animated network/signal mesh -->
+  <div class="absolute inset-0 -z-10 bg-gradient-to-br from-primary-light via-bg to-accent-light/40"></div>
+  <svg class="absolute inset-0 -z-10 w-full h-full opacity-30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="5%" y1="20%" x2="40%" y2="10%" stroke="#2563EB" stroke-width="1.5" class="signal-line animate-waveMove"/>
+    <line x1="40%" y1="10%" x2="70%" y2="30%" stroke="#0EA5E9" stroke-width="1.5" class="signal-line animate-waveMove"/>
+    <line x1="10%" y1="70%" x2="45%" y2="55%" stroke="#10B981" stroke-width="1.5" class="signal-line animate-waveMove"/>
+    <line x1="60%" y1="80%" x2="90%" y2="60%" stroke="#2563EB" stroke-width="1.5" class="signal-line animate-waveMove"/>
+    <circle cx="5%" cy="20%" r="4" fill="#2563EB" class="animate-pulseDot"/>
+    <circle cx="40%" cy="10%" r="4" fill="#0EA5E9" class="animate-pulseDot"/>
+    <circle cx="70%" cy="30%" r="4" fill="#10B981" class="animate-pulseDot"/>
+    <circle cx="10%" cy="70%" r="4" fill="#2563EB" class="animate-pulseDot"/>
+    <circle cx="90%" cy="60%" r="4" fill="#0EA5E9" class="animate-pulseDot"/>
+  </svg>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal in-view">
+      <span class="inline-flex items-center gap-2 bg-white/80 glass text-primary text-xs font-semibold px-4 py-2 rounded-full shadow-card mb-6">
+        <i data-lucide="zap" class="w-3.5 h-3.5"></i> Respon &lt; 5 Menit
+      </span>
+      <h1 class="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.1] text-ink">
+        Internet Cepat,<br> <span class="text-primary">Pasang Hari Ini Juga</span>
+      </h1>
+      <p class="mt-6 text-lg text-ink/70 max-w-lg">
+        Layanan pemasangan WiFi fiber untuk rumah, kos, kantor, hingga sekolah. Teknisi berpengalaman, harga transparan, respon cepat kurang dari 5 menit.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#paket" class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-7 py-3.5 rounded-full shadow-soft transition-all hover:-translate-y-0.5">
+          Pasang WiFi Sekarang <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white hover:bg-accent-light text-ink font-semibold px-7 py-3.5 rounded-full shadow-card border border-black/5 transition-all hover:-translate-y-0.5">
+          <i data-lucide="message-circle" class="w-4 h-4 text-accent"></i> Chat via WhatsApp
+        </a>
+      </div>
+      <div class="mt-10 flex flex-wrap items-center gap-6 text-sm text-ink/60 font-medium">
+        <span class="flex items-center gap-1.5"><i data-lucide="star" class="w-4 h-4 text-amber-400 fill-amber-400"></i> 4.9/5 Rating</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="users" class="w-4 h-4 text-primary"></i> <span class="counter font-bold text-ink" data-target="1000">0</span>+ Pelanggan</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4 text-accent"></i> Bergaransi</span>
+      </div>
+    </div>
+
+    <!-- Illustration built with CSS/SVG, no broken image links -->
+    <div class="relative flex justify-center reveal in-view" style="animation-delay:.15s">
+      <div class="relative w-72 h-72 md:w-96 md:h-96 animate-floatSlow">
+        <div class="absolute inset-0 rounded-full bg-gradient-to-br from-primary to-secondary opacity-10 blur-2xl"></div>
+        <div class="absolute inset-8 rounded-xl2 glass shadow-soft flex flex-col items-center justify-center gap-4">
+          <div class="w-20 h-20 rounded-2xl bg-primary flex items-center justify-center shadow-soft">
+            <i data-lucide="router" class="w-10 h-10 text-white"></i>
+          </div>
+          <div class="flex gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulseDot"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulseDot" style="animation-delay:.3s"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulseDot" style="animation-delay:.6s"></span>
+          </div>
+          <p class="text-xs font-semibold text-ink/60">Sinyal Fiber Optik Stabil</p>
+        </div>
+        <div class="absolute -top-3 -right-3 bg-white rounded-xl2 shadow-card px-4 py-2.5 flex items-center gap-2 text-xs font-bold">
+          <i data-lucide="gauge" class="w-4 h-4 text-accent"></i> 100 Mbps+
+        </div>
+        <div class="absolute -bottom-3 -left-3 bg-white rounded-xl2 shadow-card px-4 py-2.5 flex items-center gap-2 text-xs font-bold">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-primary"></i> Terpasang Hari Ini
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUSTED BY ============ -->
+<section id="trusted-by" class="py-10 border-y border-black/5 bg-white">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <p class="text-center text-xs font-semibold tracking-widest text-ink/40 uppercase mb-6">Dipercaya oleh berbagai kalangan</p>
+    <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6 opacity-60">
+      <span class="font-heading font-bold text-lg">Kos Nusantara</span>
+      <span class="font-heading font-bold text-lg">Warkop Digital</span>
+      <span class="font-heading font-bold text-lg">SMA Harapan</span>
+      <span class="font-heading font-bold text-lg">CV Maju Jaya</span>
+      <span class="font-heading font-bold text-lg">Toko Sinar</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KENAPA MEMILIH KAMI ============ -->
+<section id="kenapa-kami" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="text-accent font-semibold text-sm tracking-wide uppercase">Kenapa Indibiz</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Alasan Ribuan Orang Percaya Kami</h2>
+      <p class="mt-4 text-ink/60">Bukan sekadar pasang WiFi, kami memastikan koneksi Anda benar-benar bisa diandalkan.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card -->
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5">
+        <div class="w-12 h-12 rounded-xl bg-primary-light flex items-center justify-center mb-5"><i data-lucide="hard-hat" class="w-6 h-6 text-primary"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Teknisi Berpengalaman</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Dipasang oleh tim profesional bersertifikat, minim kesalahan instalasi dan rapi.</p>
+      </div>
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5" style="animation-delay:.1s">
+        <div class="w-12 h-12 rounded-xl bg-accent-light flex items-center justify-center mb-5"><i data-lucide="timer" class="w-6 h-6 text-accent"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Respon Cepat &lt; 5 Menit</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Chat dibalas cepat, jadwal pemasangan fleksibel sesuai waktu luang Anda.</p>
+      </div>
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5" style="animation-delay:.2s">
+        <div class="w-12 h-12 rounded-xl bg-primary-light flex items-center justify-center mb-5"><i data-lucide="receipt" class="w-6 h-6 text-primary"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Harga Transparan</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Tanpa biaya tersembunyi, semua rincian biaya dijelaskan sejak awal.</p>
+      </div>
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5" style="animation-delay:.05s">
+        <div class="w-12 h-12 rounded-xl bg-accent-light flex items-center justify-center mb-5"><i data-lucide="shield-check" class="w-6 h-6 text-accent"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Garansi Pemasangan</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Ada masalah setelah pasang? Kami tangani gratis sesuai ketentuan garansi.</p>
+      </div>
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5" style="animation-delay:.15s">
+        <div class="w-12 h-12 rounded-xl bg-primary-light flex items-center justify-center mb-5"><i data-lucide="signal-high" class="w-6 h-6 text-primary"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Jaringan Fiber Berkualitas</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Koneksi stabil dan minim gangguan meski cuaca sedang tidak bersahabat.</p>
+      </div>
+      <div class="reveal bg-white rounded-xl2 p-7 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 border border-black/5" style="animation-delay:.25s">
+        <div class="w-12 h-12 rounded-xl bg-accent-light flex items-center justify-center mb-5"><i data-lucide="headset" class="w-6 h-6 text-accent"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Support Purna Jual</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Maintenance dan bantuan teknis siap membantu kapan pun dibutuhkan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAKET WIFI ============ -->
+<section id="paket" class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="text-primary font-semibold text-sm tracking-wide uppercase">Paket WiFi</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Pilih Paket Sesuai Kebutuhan</h2>
+      <p class="mt-4 text-ink/60">Harga di bawah adalah <span class="italic">contoh ilustrasi</span> — hubungi kami untuk penawaran sesuai lokasi Anda.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8 items-start">
+      <!-- Basic -->
+      <div class="reveal bg-bg rounded-xl2 p-8 border border-black/5 shadow-card">
+        <h3 class="font-heading font-bold text-xl">Basic</h3>
+        <p class="text-ink/50 text-sm mt-1">Cocok untuk rumah & kos kecil</p>
+        <div class="mt-6 flex items-end gap-1">
+          <span class="text-4xl font-heading font-extrabold">Rp150rb</span><span class="text-ink/50 mb-1">/bulan*</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-ink/70">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Kecepatan hingga 20 Mbps</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> 1 titik pemasangan</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Free instalasi router</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Support standar</li>
+        </ul>
+        <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="mt-8 block text-center bg-white border border-primary text-primary font-semibold py-3 rounded-full hover:bg-primary-light transition-all">Pilih Paket Ini</a>
+      </div>
+      <!-- Pro - Highlighted -->
+      <div class="reveal relative bg-gradient-to-br from-primary to-secondary rounded-xl2 p-8 shadow-soft text-white md:-translate-y-4" style="animation-delay:.1s">
+        <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-accent text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-card">Paling Populer</span>
+        <h3 class="font-heading font-bold text-xl">Pro</h3>
+        <p class="text-white/70 text-sm mt-1">Cocok untuk kantor & kos banyak kamar</p>
+        <div class="mt-6 flex items-end gap-1">
+          <span class="text-4xl font-heading font-extrabold">Rp300rb</span><span class="text-white/70 mb-1">/bulan*</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-white/90">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5"></i> Kecepatan hingga 50 Mbps</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5"></i> Multi-device stabil</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5"></i> Free instalasi + router dual-band</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5"></i> Support prioritas</li>
+        </ul>
+        <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="mt-8 block text-center bg-white text-primary font-semibold py-3 rounded-full hover:bg-bg transition-all">Pilih Paket Ini</a>
+      </div>
+      <!-- Business -->
+      <div class="reveal bg-bg rounded-xl2 p-8 border border-black/5 shadow-card" style="animation-delay:.2s">
+        <h3 class="font-heading font-bold text-xl">Business</h3>
+        <p class="text-ink/50 text-sm mt-1">Cocok untuk sekolah, cafe, toko</p>
+        <div class="mt-6 flex items-end gap-1">
+          <span class="text-4xl font-heading font-extrabold">Rp500rb</span><span class="text-ink/50 mb-1">/bulan*</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-ink/70">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Kecepatan hingga 100 Mbps</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Multi-titik akses</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Free instalasi + access point</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Support 24/7</li>
+        </ul>
+        <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="mt-8 block text-center bg-white border border-primary text-primary font-semibold py-3 rounded-full hover:bg-primary-light transition-all">Pilih Paket Ini</a>
+      </div>
+    </div>
+    <p class="text-center text-xs text-ink/40 mt-6">*Harga bersifat ilustrasi/placeholder. Hubungi kami untuk penawaran resmi sesuai area Anda.</p>
+  </div>
+</section>
+
+<!-- ============ AREA LAYANAN ============ -->
+<section id="area-layanan" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <span class="text-accent font-semibold text-sm tracking-wide uppercase">Area Layanan</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Kami Sudah Menjangkau Area Anda?</h2>
+      <p class="mt-4 text-ink/60">Layanan pemasangan tersedia di kota-kota berikut, dengan area terus bertambah setiap bulan.</p>
+      <div class="mt-6 flex flex-wrap gap-2.5">
+        <span class="bg-white border border-black/5 shadow-card px-4 py-2 rounded-full text-sm font-medium flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary"></i> Kota Anda</span>
+        <span class="bg-white border border-black/5 shadow-card px-4 py-2 rounded-full text-sm font-medium flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary"></i> Kecamatan A</span>
+        <span class="bg-white border border-black/5 shadow-card px-4 py-2 rounded-full text-sm font-medium flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary"></i> Kecamatan B</span>
+        <span class="bg-white border border-black/5 shadow-card px-4 py-2 rounded-full text-sm font-medium flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary"></i> Kecamatan C</span>
+        <span class="bg-white border border-black/5 shadow-card px-4 py-2 rounded-full text-sm font-medium flex items-center gap-1.5"><i data-lucide="plus" class="w-3.5 h-3.5 text-accent"></i> & Area Sekitar</span>
+      </div>
+      <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full shadow-soft transition-all hover:-translate-y-0.5">
+        Cek Area Saya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+    <div class="reveal rounded-xl2 overflow-hidden shadow-card border border-black/5 aspect-[4/3] relative bg-primary-light" style="animation-delay:.1s">
+      <!-- Maps placeholder -->
+      <div class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-primary/60">
+        <i data-lucide="map" class="w-16 h-16"></i>
+        <p class="text-sm font-semibold">Peta Area Layanan (Google Maps)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAYANAN KAMI ============ -->
+<section id="layanan" class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="text-primary font-semibold text-sm tracking-wide uppercase">Layanan Kami</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Solusi Lengkap Kebutuhan Jaringan</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="plug-zap" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Pemasangan Baru</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Instalasi WiFi fiber dari nol, siap pakai hari itu juga.</p>
+      </div>
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all" style="animation-delay:.05s">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="wrench" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Perbaikan WiFi</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Atasi WiFi lemot, sering putus, atau error konfigurasi.</p>
+      </div>
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all" style="animation-delay:.1s">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="cable" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Tarik Kabel LAN</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Pemasangan jaringan kabel untuk kestabilan maksimal.</p>
+      </div>
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all" style="animation-delay:.15s">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="router" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Instalasi Router</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Setup dan konfigurasi router baru atau tambahan.</p>
+      </div>
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all" style="animation-delay:.2s">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="camera" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Pasang CCTV</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Instalasi kamera keamanan terintegrasi jaringan.</p>
+      </div>
+      <div class="reveal group bg-bg rounded-xl2 p-7 border border-black/5 hover:border-primary/30 transition-all" style="animation-delay:.25s">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="settings-2" class="w-6 h-6 text-white"></i></div>
+        <h3 class="font-heading font-bold text-lg mb-2">Maintenance Berkala</h3>
+        <p class="text-ink/60 text-sm leading-relaxed">Perawatan rutin agar jaringan selalu optimal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARA PEMESANAN ============ -->
+<section id="cara-pesan" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <span class="text-accent font-semibold text-sm tracking-wide uppercase">Cara Pemesanan</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Empat Langkah Menuju Internet Stabil</h2>
+    </div>
+    <div class="grid md:grid-cols-4 gap-8 relative">
+      <div class="hidden md:block absolute top-8 left-[12.5%] right-[12.5%] h-0.5 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+      <div class="reveal relative text-center">
+        <div class="w-16 h-16 mx-auto rounded-full bg-primary text-white font-heading font-bold text-xl flex items-center justify-center shadow-soft relative z-10">1</div>
+        <h3 class="font-heading font-bold mt-5 mb-2">Hubungi Kami</h3>
+        <p class="text-sm text-ink/60">Chat WhatsApp atau isi form pemesanan di website.</p>
+      </div>
+      <div class="reveal relative text-center" style="animation-delay:.1s">
+        <div class="w-16 h-16 mx-auto rounded-full bg-primary text-white font-heading font-bold text-xl flex items-center justify-center shadow-soft relative z-10">2</div>
+        <h3 class="font-heading font-bold mt-5 mb-2">Survey & Penawaran</h3>
+        <p class="text-sm text-ink/60">Tim kami cek kebutuhan dan beri penawaran harga.</p>
+      </div>
+      <div class="reveal relative text-center" style="animation-delay:.2s">
+        <div class="w-16 h-16 mx-auto rounded-full bg-primary text-white font-heading font-bold text-xl flex items-center justify-center shadow-soft relative z-10">3</div>
+        <h3 class="font-heading font-bold mt-5 mb-2">Jadwal Pemasangan</h3>
+        <p class="text-sm text-ink/60">Tentukan waktu pemasangan yang paling sesuai.</p>
+      </div>
+      <div class="reveal relative text-center" style="animation-delay:.3s">
+        <div class="w-16 h-16 mx-auto rounded-full bg-accent text-white font-heading font-bold text-xl flex items-center justify-center shadow-soft relative z-10">4</div>
+        <h3 class="font-heading font-bold mt-5 mb-2">Internet Siap Pakai</h3>
+        <p class="text-sm text-ink/60">Teknisi datang, pasang, dan langsung bisa digunakan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONI ============ -->
+<section id="testimoni" class="py-20 md:py-28 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="text-primary font-semibold text-sm tracking-wide uppercase">Testimoni</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Apa Kata Pelanggan Kami</h2>
+    </div>
+
+    <div class="relative max-w-3xl mx-auto">
+      <div class="overflow-hidden">
+        <div id="testiTrack" class="testi-track flex">
+          <!-- Slide 1 -->
+          <div class="w-full flex-shrink-0 px-2">
+            <div class="bg-bg rounded-xl2 p-8 md:p-10 shadow-card border border-black/5 text-center">
+              <div class="flex justify-center gap-1 mb-4">
+                <i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i>
+              </div>
+              <p class="text-ink/70 italic">"Prosesnya cepat banget, dari chat sampai terpasang cuma sehari. Sinyalnya juga stabil sampai sekarang."</p>
+              <div class="mt-6 flex items-center justify-center gap-3">
+                <div class="w-11 h-11 rounded-full bg-primary flex items-center justify-center text-white font-heading font-bold">R</div>
+                <div class="text-left"><p class="font-semibold text-sm">Rani A.</p><p class="text-xs text-ink/50">Pemilik Rumah</p></div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="w-full flex-shrink-0 px-2">
+            <div class="bg-bg rounded-xl2 p-8 md:p-10 shadow-card border border-black/5 text-center">
+              <div class="flex justify-center gap-1 mb-4">
+                <i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i>
+              </div>
+              <p class="text-ink/70 italic">"Sebagai pemilik kos, saya butuh WiFi yang stabil buat semua penghuni. Indibiz kasih solusi yang pas dan harganya masuk akal."</p>
+              <div class="mt-6 flex items-center justify-center gap-3">
+                <div class="w-11 h-11 rounded-full bg-secondary flex items-center justify-center text-white font-heading font-bold">B</div>
+                <div class="text-left"><p class="font-semibold text-sm">Budi S.</p><p class="text-xs text-ink/50">Pemilik Kos</p></div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="w-full flex-shrink-0 px-2">
+            <div class="bg-bg rounded-xl2 p-8 md:p-10 shadow-card border border-black/5 text-center">
+              <div class="flex justify-center gap-1 mb-4">
+                <i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i><i data-lucide="star" class="w-5 h-5 text-amber-400 fill-amber-400"></i>
+              </div>
+              <p class="text-ink/70 italic">"Teknisinya sopan dan rapi kerjanya. Waktu ada kendala kecil, langsung ditangani tanpa biaya tambahan."</p>
+              <div class="mt-6 flex items-center justify-center gap-3">
+                <div class="w-11 h-11 rounded-full bg-accent flex items-center justify-center text-white font-heading font-bold">S</div>
+                <div class="text-left"><p class="font-semibold text-sm">Siti M.</p><p class="text-xs text-ink/50">Pemilik Cafe</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center gap-2 mt-6" id="testiDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="py-20 md:py-28">
+  <div class="max-w-4xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="text-accent font-semibold text-sm tracking-wide uppercase">FAQ</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Pertanyaan yang Sering Diajukan</h2>
+    </div>
+    <div class="space-y-3" id="faqList">
+      <!-- FAQ items generated below -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BESAR ============ -->
+<section id="cta-besar" class="py-20 md:py-28 relative overflow-hidden">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-br from-primary via-primary-dark to-secondary"></div>
+  <svg class="absolute inset-0 -z-10 w-full h-full opacity-20" preserveAspectRatio="none">
+    <circle cx="15%" cy="30%" r="3" fill="white" class="animate-pulseDot"/>
+    <circle cx="80%" cy="20%" r="3" fill="white" class="animate-pulseDot" style="animation-delay:.4s"/>
+    <circle cx="50%" cy="80%" r="3" fill="white" class="animate-pulseDot" style="animation-delay:.8s"/>
+  </svg>
+  <div class="max-w-3xl mx-auto px-5 md:px-8 text-center reveal">
+    <h2 class="font-heading font-extrabold text-3xl md:text-5xl text-white leading-tight">
+      Jangan Biarkan Internet Lambat<br class="hidden md:block"> Menghambat Aktivitas Anda
+    </h2>
+    <p class="mt-5 text-white/80 text-lg">Ribuan pelanggan sudah merasakan internet stabil bersama Indibiz. Sekarang giliran Anda.</p>
+    <div class="mt-9 flex flex-wrap justify-center gap-4">
+      <a href="#form-pemesanan" class="inline-flex items-center gap-2 bg-white text-primary font-semibold px-8 py-4 rounded-full shadow-soft transition-all hover:-translate-y-0.5">
+        Pasang WiFi Sekarang <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+      <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-white font-semibold px-8 py-4 rounded-full shadow-soft transition-all hover:-translate-y-0.5">
+        <i data-lucide="message-circle" class="w-4 h-4"></i> Chat via WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORM PEMESANAN ============ -->
+<section id="form-pemesanan" class="py-20 md:py-28 bg-white">
+  <div class="max-w-2xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-10 reveal">
+      <span class="text-primary font-semibold text-sm tracking-wide uppercase">Ajukan Pemasangan</span>
+      <h2 class="font-heading font-extrabold text-3xl md:text-4xl mt-3 text-ink">Isi Form, Tim Kami Segera Hubungi Anda</h2>
+    </div>
+    <form id="orderForm" class="reveal bg-bg rounded-xl2 p-6 md:p-10 shadow-card border border-black/5 space-y-5">
+      <div>
+        <label for="nama" class="block text-sm font-semibold mb-1.5">Nama Lengkap</label>
+        <input id="nama" name="nama" type="text" required placeholder="Nama Anda" class="w-full px-4 py-3 rounded-xl border border-black/10 bg-white focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all">
+      </div>
+      <div>
+        <label for="wa" class="block text-sm font-semibold mb-1.5">Nomor WhatsApp</label>
+        <input id="wa" name="wa" type="tel" required placeholder="08xxxxxxxxxx" class="w-full px-4 py-3 rounded-xl border border-black/10 bg-white focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all">
+      </div>
+      <div>
+        <label for="alamat" class="block text-sm font-semibold mb-1.5">Alamat</label>
+        <input id="alamat" name="alamat" type="text" required placeholder="Alamat lengkap pemasangan" class="w-full px-4 py-3 rounded-xl border border-black/10 bg-white focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all">
+      </div>
+      <div>
+        <label for="jenis" class="block text-sm font-semibold mb-1.5">Jenis Pemasangan</label>
+        <select id="jenis" name="jenis" class="w-full px-4 py-3 rounded-xl border border-black/10 bg-white focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all">
+          <option>WiFi Rumah</option>
+          <option>WiFi Kos</option>
+          <option>WiFi Kantor / UMKM</option>
+          <option>WiFi Sekolah</option>
+          <option>CCTV</option>
+          <option>Jaringan LAN</option>
+          <option>Maintenance</option>
+        </select>
+      </div>
+      <div>
+        <label for="pesan" class="block text-sm font-semibold mb-1.5">Pesan (opsional)</label>
+        <textarea id="pesan" name="pesan" rows="3" placeholder="Ceritakan kebutuhan Anda..." class="w-full px-4 py-3 rounded-xl border border-black/10 bg-white focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3.5 rounded-full shadow-soft transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+        Ajukan Pemasangan <i data-lucide="send" class="w-4 h-4"></i>
+      </button>
+      <p id="formSuccess" class="hidden text-center text-accent text-sm font-semibold">Terima kasih! Tim kami akan segera menghubungi Anda.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <a href="#hero" class="flex items-center gap-2 font-heading font-extrabold text-xl mb-4">
+        <span class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center"><i data-lucide="wifi" class="w-5 h-5 text-white"></i></span>
+        indibiz
+      </a>
+      <p class="text-white/60 text-sm leading-relaxed">Jasa pemasangan WiFi, CCTV, dan jaringan LAN terpercaya untuk rumah, kos, kantor, dan sekolah.</p>
+      <div class="flex gap-3 mt-5">
+        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="TikTok" class="w-9 h-9 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors"><i data-lucide="music-2" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-heading font-bold mb-4">Layanan</h4>
+      <ul class="space-y-2.5 text-sm text-white/60">
+        <li><a href="#layanan" class="hover:text-white transition-colors">Pemasangan WiFi</a></li>
+        <li><a href="#layanan" class="hover:text-white transition-colors">Perbaikan WiFi</a></li>
+        <li><a href="#layanan" class="hover:text-white transition-colors">Pasang CCTV</a></li>
+        <li><a href="#layanan" class="hover:text-white transition-colors">Jaringan LAN</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-heading font-bold mb-4">Kontak</h4>
+      <ul class="space-y-2.5 text-sm text-white/60">
+        <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 flex-shrink-0"></i> Isi Alamat Lengkap, Kota/Kabupaten</li>
+        <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> +62 8xx-xxxx-xxxx</li>
+        <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> halo@indibiz.example.com</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-heading font-bold mb-4">Jam Operasional</h4>
+      <ul class="space-y-2.5 text-sm text-white/60">
+        <li class="flex justify-between"><span>Senin–Sabtu</span><span>08.00–20.00</span></li>
+        <li class="flex justify-between"><span>Minggu</span><span>09.00–17.00</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/40">
+    <p>© 2026 Indibiz. Seluruh hak cipta dilindungi.</p>
+    <p>Dibuat dengan ❤️ untuk internet Indonesia yang lebih stabil.</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a href="https://wa.me/6280000000000" target="_blank" rel="noopener" aria-label="Chat via WhatsApp"
+   class="fixed bottom-24 md:bottom-8 right-5 md:right-8 z-40 w-14 h-14 rounded-full bg-accent shadow-soft flex items-center justify-center hover:scale-110 transition-transform">
+  <i data-lucide="message-circle" class="w-7 h-7 text-white"></i>
+  <span class="absolute inset-0 rounded-full bg-accent animate-ping opacity-30"></span>
+</a>
+
+<!-- ============ STICKY MOBILE CTA ============ -->
+<div class="fixed bottom-0 inset-x-0 z-40 md:hidden glass border-t border-black/5 px-4 py-3 flex gap-3">
+  <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="flex-1 text-center bg-white border border-primary text-primary font-semibold py-3 rounded-full text-sm">WhatsApp</a>
+  <a href="#form-pemesanan" class="flex-1 text-center bg-primary text-white font-semibold py-3 rounded-full text-sm">Pasang Sekarang</a>
+</div>
+
+<script>
+  // Render icons
+  document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  window.addEventListener('load', () => { if (window.lucide) lucide.createIcons(); });
+
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+  // Navbar shadow on scroll
+  const navInner = document.getElementById('navInner');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 20) {
+      navInner.classList.add('bg-white/90', 'shadow-card', 'backdrop-blur-md');
+    } else {
+      navInner.classList.remove('bg-white/90', 'shadow-card', 'backdrop-blur-md');
+    }
+  });
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  console.log(revealEls.length);
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 60));
+        const tick = () => {
+          current += step;
+          if (current >= target) { el.textContent = target; return; }
+          el.textContent = current;
+          requestAnimationFrame(tick);
+        };
+        tick();
+        counterObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => counterObserver.observe(el));
+
+  // FAQ accordion (built dynamically to keep content in one place)
+  const faqData = [
+    { q: 'Berapa lama proses pemasangan WiFi?', a: 'Pemasangan standar biasanya selesai dalam 1–3 jam, tergantung kondisi lokasi dan jenis instalasi.' },
+    { q: 'Apakah ada biaya survey?', a: 'Survey lokasi umumnya gratis untuk area yang sudah kami jangkau. Konfirmasikan langsung via WhatsApp untuk kepastian.' },
+    { q: 'Wilayah mana saja yang sudah dilayani?', a: 'Cek daftar lengkap di bagian "Area Layanan", atau tanyakan langsung ke tim kami untuk memastikan lokasi Anda tercakup.' },
+    { q: 'Apakah bisa pasang di hari yang sama?', a: 'Bisa, selama jadwal teknisi tersedia dan lokasi sudah kami survey sebelumnya.' },
+    { q: 'Bagaimana jika WiFi bermasalah setelah dipasang?', a: 'Hubungi tim support kami, dan teknisi akan menangani masalah sesuai ketentuan garansi tanpa biaya tambahan.' },
+    { q: 'Apakah ada garansi pemasangan?', a: 'Ya, setiap pemasangan disertai garansi untuk kualitas instalasi dan perangkat yang digunakan.' },
+    { q: 'Berapa kecepatan internet yang ditawarkan?', a: 'Mulai dari 20 Mbps hingga 100 Mbps+, tergantung paket yang dipilih dan kebutuhan Anda.' },
+    { q: 'Apakah bisa upgrade paket di kemudian hari?', a: 'Tentu, Anda bisa mengajukan upgrade paket kapan saja melalui tim support kami.' },
+    { q: 'Metode pembayaran apa saja yang tersedia?', a: 'Kami menerima transfer bank, e-wallet, dan metode pembayaran lain yang akan diinformasikan saat proses pemesanan.' },
+    { q: 'Apakah melayani pemasangan CCTV terpisah dari WiFi?', a: 'Ya, pemasangan CCTV dapat dilakukan secara terpisah maupun digabung dengan paket WiFi.' },
+  ];
+  const faqList = document.getElementById('faqList');
+  faqData.forEach((item, i) => {
+    const div = document.createElement('div');
+    div.className = 'accordion-item reveal bg-white rounded-xl2 border border-black/5 shadow-card overflow-hidden';
+    div.style.animationDelay = (i * 0.04) + 's';
+    div.innerHTML = `
+      <button type="button" class="w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold">
+        <span>${item.q}</span>
+        <i data-lucide="chevron-down" class="chevron w-5 h-5 text-primary flex-shrink-0"></i>
+      </button>
+      <div class="accordion-content px-6 text-sm text-ink/60 leading-relaxed">
+        <p class="pb-5">${item.a}</p>
+      </div>`;
+    div.querySelector('button').addEventListener('click', () => {
+      div.classList.toggle('open');
+    });
+    faqList.appendChild(div);
+    revealObserver.observe(div);
+  });
+  if (window.lucide) lucide.createIcons();
+
+  // Testimonial slider (auto + dots)
+  const track = document.getElementById('testiTrack');
+  const dotsWrap = document.getElementById('testiDots');
+  const slideCount = track.children.length;
+  let currentSlide = 0;
+  for (let i = 0; i < slideCount; i++) {
+    const dot = document.createElement('button');
+    dot.className = 'w-2.5 h-2.5 rounded-full transition-all ' + (i === 0 ? 'bg-primary w-6' : 'bg-primary/20');
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsWrap.appendChild(dot);
+  }
+  function goToSlide(i) {
+    currentSlide = i;
+    track.style.transform = `translateX(-${i * 100}%)`;
+    [...dotsWrap.children].forEach((d, idx) => {
+      d.className = 'h-2.5 rounded-full transition-all ' + (idx === i ? 'bg-primary w-6' : 'bg-primary/20 w-2.5');
+    });
+  }
+  setInterval(() => { goToSlide((currentSlide + 1) % slideCount); }, 5000);
+
+  // Form submit (demo - replace with real backend/WhatsApp API integration)
+  const form = document.getElementById('orderForm');
+  const formSuccess = document.getElementById('formSuccess');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    formSuccess.classList.remove('hidden');
+    form.querySelectorAll('input, textarea, select, button').forEach(el => el.disabled = true);
+  });
+
+  // Close mobile menu on link click
+  document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  console.log('JS BERJALAN');
+</script>
+
+</body>
+</html>
